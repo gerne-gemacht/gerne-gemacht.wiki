@@ -1,0 +1,5 @@
+Herzlich willkommen bei Gerne-Gemacht!
+
+Hier entsteht die Software für das _Gerne-Gemacht-System_. Ziel ist die Schaffung einer Infrastruktur, die das Schenken und Tauschen von Waren und Dienstleistungen fördert. Hierzu verwaltet das System Dankbarkeitspunkte, welche auf freiwilliger Basis vom Beschenkten zum Schenker vergeben werden können.
+
+Auch das Gerne-Gemacht-System ist _gerne gemacht_ und entsteht daher kostenlos als Open-Source-Projekt unter der link:../blob/master/LICENSE[Apache Software Lizenz 2.0].
