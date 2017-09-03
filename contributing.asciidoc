@@ -1,0 +1,20 @@
+:toc:
+toc::[]
+
+= Mitarbeit
+
+Dieses Projekt freut sich über Deine Beteiligung und Dein Feedback.
+Mit den Hinweisen auf dieser Seite wollen wir Dir helfen, unnötigen Aufwand und potentiellen Frust zu ersparen.
+
+== Issues
+Wir freuen uns über Dein Feedback. Fehler oder konkrete Verbesserungsvorschläge können als Issue eingestellt werden.
+Hierzu bitten wir jedoch folgende Aspekte zu beachten:
+
+* Bitte prüfe über eine Suche, ob Dein Anliegen nicht bereits als Issue gemeldet wurde. Dann erreichst Du viel mehr, wenn Du den bestehenden Issue kommentierst und nicht einen neuen anlegst, den wir dann als Duplikat schließen müssen.
+* Bitte beschreibe dein Anliegen konkret und sachlich.
+
+== Pull-Requests
+TODO
+
+== Beiträge im Wiki
+TODO
