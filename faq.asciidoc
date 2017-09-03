@@ -1,0 +1,9 @@
+:toc:
+toc::[]
+
+= FAQs
+
+Hier sind die FAQs (Frequently Asked Questions = häufig gestellten Fragen) zu Gerne Gemacht.
+
+== Warum kann ich nicht auch Waren zum Verkauf oder Tausch anbieten?
+Die Platform will die Geschenk-Ökonomie fördern. Zum Verkaufen oder Tauschen gibt es bereits zahlreiche andere Plattformen, die Sie nutzen können?
