@@ -1,2 +1,3 @@
 * link:..[Home]
+* link:contributing[Mitarbeit]
 * link:faq[FAQs]
